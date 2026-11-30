@@ -32,10 +32,10 @@ featuredSlider:
     description: Rated 5* on all platforms
     buttonUrl: happy-sailors/
 featuredBanner:
-  buttonTitle: BLACK FRIDAY SAIL ON NOW
-  buttonUrl: black-friday-sails-2026/
-  image: /uploads/elegant-red-nautical-christmas-background.png
-  title: SAVE UP TO $400 ON CHARTERS
+  buttonTitle: Midnight Fireworks Charters Available
+  buttonUrl: boat-charter/gold-coast-new-years-eve-2026-cruise/
+  image: /uploads/new-years-fireworks-ls.jpg
+  title: NEW YEAR'S EVE
 services:
   - image: /uploads/46eb2fd9-8696-483f-a071-9453ef88c978.jpg
     serviceContent:
