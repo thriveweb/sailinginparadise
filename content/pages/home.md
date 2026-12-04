@@ -13,9 +13,9 @@ featuredSlider:
   - title: Chat with our friendly team
     description: Call us on 0438915222
     buttonUrl: Tel:0438915222
-  - title: Christmas Party Charters
-    description: Celebrate with your team!
-    buttonUrl: boat-charter/gold-coast-christmas-parties/
+  - title: LAST MINUTE RATES
+    description: See special rates for the next 2 weeks.
+    buttonUrl: boat-charter/last-minute-charters/
   - title: 3 boats to choose from
     description: Take a tour of the fleet, Island Time, Oceans, Spirit of Gwonda
     buttonUrl: our-boats/
