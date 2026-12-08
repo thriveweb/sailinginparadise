@@ -67,7 +67,7 @@ meta:
 ---
  ﻿
 
-Planning a boat day on the Gold Coast? Whether you're celebrating a [birthday](https://sailinginparadise.com.au/boat-charter/gold-coast-birthday-parties/), organising a [hens party](https://sailinginparadise.com.au/boat-charter/gold-coast-hens-parties/), planning a [corporate event](https://sailinginparadise.com.au/boat-charter/gold-coast-corporate-events/) or simply looking to spend a beautiful day on the water with your favourite people, here's a little insider tip: 
+Planning a boat day on the Gold Coast? H[birthday](https://sailinginparadise.com.au/boat-charter/gold-coast-birthday-parties/), organising a [hens party](https://sailinginparadise.com.au/boat-charter/gold-coast-hens-parties/), planning a [corporate event](https://sailinginparadise.com.au/boat-charter/gold-coast-corporate-events/) or simply looking to spend a beautiful day on the water with your favourite people, here's a little insider tip: 
 
  ﻿
 
@@ -78,8 +78,6 @@ Planning a boat day on the Gold Coast? Whether you're celebrating a [birthday](h
 With so many boat hire options and third-party booking platforms out there, it can be difficult to know exactly what you're booking, who you're booking with and whether you're getting the best value for your money.
 
  ﻿
-
-At Sailing in Paradise, we own and operate our three beautiful sailing catamarans right here on the Gold Coast. From your very first enquiry to the moment you step off the boat, you're dealing directly with the people who make your boat day happen.
 
 From better value and personalised service to trusted local knowledge, here's why it pays to go straight to the source.
 
@@ -93,11 +91,9 @@ Why pay more for the same experience?
 
  ﻿
 
-Third-party boat booking platforms often charge commissions and service fees, which can increase the overall cost of your boat charter. By booking directly with Sailing in Paradise, you can skip unnecessary third-party costs and access our best available direct booking rates. That means more room in your budget for the fun stuff - think delicious grazing boards, a DJ, drinks or even an extra hour out on the water!
+Third-party boat booking platforms often charge commissions and service fees, which can increase the overall cost of your boat charter. By booking directly with Sailing in Paradise, you can access our best available direct booking rates. That means more room in your budget for the fun stuff - think delicious grazing boards, a DJ, drinks or even an extra hour out on the water!
 
- ﻿
-
-You can **[check our availability and pricing online](https://sailinginparadise.rezdy.com/?iframe=true)** or **[speak directly with our team](https://sailinginparadise.com.au/booking-enquiry/)** to find the best option for your group and budget.
+ 
 
  ﻿
 
@@ -105,23 +101,25 @@ You can **[check our availability and pricing online](https://sailinginparadise.
 
 ## 2. Real people. Real local knowledge.
 
-Nobody knows our boats, our experiences or the Gold Coast waterways quite like we do.
+ ﻿
+
+Nobody knows our boats or the Gold Coast waterways quite like we do. 
+
+  
 
  ﻿
 
-When you book directly with us, you're communicating with a friendly, local team who genuinely care about your experience. Whether you send us an email, give us a call or slide into our DMs, you'll be chatting with someone who understands what makes a great boat day.
+When you book directly with us, you're dealing with a friendly, local team based right here at Marina Mirage in Main Beach — not an interstate booking agency or offshore call centre. With over 15 years of experience and thousands of events under our belts, we can offer genuine, firsthand advice on everything, from choosing the perfect boat to planning the finer details of your celebration. 
 
  ﻿
 
-**[Get to know the people behind Sailing in Paradise](https://sailinginparadise.com.au/about-us/),** from our hands-on owners and dedicated reservations team, to our experienced skippers and wonderful onboard hosts. We're based right here at Marina Mirage in Main Beach, where our three sailing catamarans are permanently berthed. We're not an interstate booking agency or an offshore call centre, we're the people on the ground and out on the water.
+**[Get to know the people behind Sailing in Paradise](https://sailinginparadise.com.au/about-us/)**, from our hands-on owners and dedicated reservations team to our experienced skippers and onboard hosts. And if something unexpected comes up, we're right here to help find a solution without the unnecessary back-and-forth through a third party. It's the kind of personalised service that makes all the difference. 
 
  ﻿
 
-Not sure which boat is best suited to your group? Wondering whether a morning, lunchtime or sunset sail would be better for your occasion? Travelling with little ones or planning something extra special? With over 15 years of experience sailing the Gold Coast waterways and hosting thousands of events, we can offer recommendations based on genuine, firsthand experience.
+**[Check our availability and pricing online](https://sailinginparadise.rezdy.com/?iframe=true)** or **[speak directly with our team](Tel:0438915222)** to find the best option for your group and budget.
 
- ﻿
 
-And if something unexpected comes up before or during your charter, you're dealing directly with the team responsible for your experience. We're right here on the Gold Coast and can work with you to find a solution without unnecessary back-and-forth through a third party. It's the kind of personalised service that makes all the difference.
 
  ﻿
 
@@ -139,38 +137,36 @@ Booking directly with us gives you the opportunity to discuss the finer details 
 
 Perhaps you're planning:
 
-* A milestone [birthday boat party](https://sailinginparadise.com.au/boat-charter/gold-coast-birthday-parties/) with your favourite people, great music and an island swim stop.
-* An unforgettable [hens party on the Gold Coast](https://sailinginparadise.com.au/boat-charter/gold-coast-hens-parties/) with grazing boards, cocktails, a DJ and all the trimmings.
+* A milestone [birthday boat party](https://sailinginparadise.com.au/boat-charter/gold-coast-birthday-parties/) with your favourite people, a DJ and an island swim stop.
+* An unforgettable [hens party on the Gold Coast](https://sailinginparadise.com.au/boat-charter/gold-coast-hens-parties/) with grazing boards, cocktails and a topless butler
 * A relaxed [family sailing charter](https://sailinginparadise.com.au/boat-charter/gold-coast-family-charters/) with swimming, paddleboarding and beach games for all ages.
 * An impressive [corporate event or team-building experience](https://sailinginparadise.com.au/boat-charter/gold-coast-corporate-events/) that gets your team out of the office and onto the water.
-* A large group celebration with one of our [raft-up events](https://sailinginparadise.com.au/boat-charter/gold-coast-raft-up-events/), accommodating up to 102 guests across our three sailing catamarans.
+* A large group celebration using multiple boats for a [raft-up event](https://sailinginparadise.com.au/boat-charter/gold-coast-raft-up-events/), accommodating up to 102 guests across our three sailing catamarans.
 
-   ﻿
-
-From choosing the perfect boat and charter duration to organising catering, entertainment and those little extras, our team can help bring your vision to life. 
-
- ﻿
-
-With over 15 years in the Gold Coast charter industry, we've also built strong relationships with a network of trusted local suppliers. From talented caterers and private chefs to DJs, entertainers and hens party topless waiters, we know exactly who to call to make your event extra special. These are tried and tested partners we've carefully selected over years of hosting events. They know our boats, understand our guests and consistently deliver the high standard of service we expect.
-
- ﻿
-
-We know what works well on board, which extras complement different occasions and how to bring everything together seamlessly on the day. Rather than spending hours researching suppliers, comparing options and coordinating multiple bookings, you can tap into our experience and trusted local connections, with the confidence that you're in good hands. Of course, you're also welcome to keep things simple and BYO your own food and drinks at no additional cost.
-
- ﻿
+   ﻿﻿
 
 Whatever you have in mind, simply **[get in touch with our friendly local team](https://sailinginparadise.com.au/booking-enquiry/)** and we'll help you create your perfect boat day.
 
  ﻿
 
-![](/uploads/axis-productions-au-35-of-35-.jpg)
+![](/uploads/xmas-f-d-3-2018-12-10-sog_7699-1-.jpg)
 
 ##  
 
-## 4. Support a local Gold Coast business
+## 4. Our local connections are your advantage.
+
+We've built strong relationships with a network of trusted local suppliers. From talented caterers and private chefs to DJs, entertainers and hens party topless waiters, our partners are tried, tested and carefully selected. They know our boats, understand our guests and consistently deliver the high standard of service we expect.
+
+ ﻿
+
+When you book directly with us, you gain access to years of local knowledge and established industry connections. Rather than spending hours researching suppliers, comparing options and coordinating multiple bookings, you can leave the finer details to us, knowing you're in good hands. Less time organising, more time celebrating.
+
+![](/uploads/91191a4e-d17b-4341-a053-84104f0507dd.jpg)
+
+## 5. Support a local Gold Coast business
 
 When you book direct, you're also supporting a locally owned and operated Gold Coast tourism business and the passionate team behind it.
 
  ﻿
 
-Since 2011, we've been creating memorable experiences on the Gold Coast Broadwater, and we love sharing our little slice of paradise with locals and visitors alike. We take pride in maintaining our beautiful boats, investing in our crew, supporting local suppliers and continually finding ways to make our guest experiences even better. When you book directly with us, you're supporting the very people who work hard to make your day on the water special. And as a small local business, every direct booking means a lot to us.
+Since 2011, we've been creating memorable experiences on the Gold Coast Broadwater, and we love sharing our little slice of paradise with locals and visitors alike. We take pride in maintaining our beautiful boats, investing in our crew, supporting local suppliers and continually finding ways to make our guest experiences even better.
