@@ -37,13 +37,15 @@ content: >-
 
   * P﻿hillip Park (beach) carpark - Limited free parking
 
+  * M﻿arina Mirage Temporary Parking next to Philip Park (beach) carpark - Limited Free Parking
+
   * M﻿ariner's Cove - Limited Paid Parking
 
 
   ###### HOW TO FIND OUR BOATS AT THE MARINAS
 
 
-  A﻿ll vessels are berthed at **Marina Mirage C Arm**.  We are on the **same jetty as Holy Ship Floating Restaurants and Gold Coast Helitours** (in between the 2).   In the below map CONTINUE TO FOLLOW THE GREEN LINE THROUGH THE GATES AND STRAIGHT AHEAD INTO THE MARINA TO ACCESS OUR VESSELS.  
+  A﻿ll vessels are berthed at **Marina Mirage C Arm**.  We are on the **same jetty as Holy Ship Floating Restaurants and Gold Coast Helitours** (in between the 2).   In the below map CONTINUE TO FOLLOW THE RED DOTTED LINE THROUGH THE GATES AND STRAIGHT AHEAD INTO THE MARINA TO ACCESS OUR VESSELS.  
 
 
   There is construction work in the area which is constantly changing and often with short notice to tenants however access to the marina will remain open.  
@@ -55,7 +57,7 @@ content: >-
   T﻿hanks and we look forward to welcoming you on board!
 
 
-  ![](/uploads/screenshot-2026-10-29-171949.png)
+  ![](/uploads/marina-map-2-.jpg)
 
 
   ###### BOARDING INFO
