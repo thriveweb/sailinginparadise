@@ -1,6 +1,6 @@
 ---
 template: SinglePost
-title: "Australia Day on the Gold Coast: Saltwater, Sunshine & Good Times"
+title: "Australia Day 2027: An Iconic Aussie Summer Boat Party"
 status: Published
 date: ""
 featuredImage: /uploads/17b4668a-b462-4c3f-b247-ed3ef1eaad5e.png
