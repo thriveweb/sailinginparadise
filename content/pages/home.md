@@ -60,11 +60,11 @@ services:
       icon: /images/uploads/wheel.svg
       title: Birthday Party Charters
 serviceBanner:
-  buttonTitle: Find your Perfect Charter
-  buttonUrl: boat-charter/
-  featuredImage: /uploads/72089e0a-c18a-41c2-855d-43c8050bc2b8.jpg
-  subtitle: Let’s Get The Party Started!
-  title: Ready to book your Gold Coast Boat Hire?
+  buttonTitle: How do I get the best service and rates?
+  buttonUrl: posts/booking-a-boat-on-the-gold-coast-read-this-first/
+  featuredImage: /uploads/3-boats-2025-city-skyline.jpg
+  subtitle: Read this first!
+  title: Booking a boat on the Gold Coast?
 secondaryBanner:
   buttonTitle: Know More
   buttonUrl: cruises
