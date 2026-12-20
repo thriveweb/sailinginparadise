@@ -60,17 +60,17 @@ services:
       icon: /images/uploads/wheel.svg
       title: Birthday Party Charters
 serviceBanner:
-  buttonTitle: How do I get the best service and rates?
+  buttonTitle: How to get the best service and rates
   buttonUrl: posts/booking-a-boat-on-the-gold-coast-read-this-first/
   featuredImage: /uploads/3-boats-2025-city-skyline.jpg
   subtitle: Read this first!
   title: Booking a boat on the Gold Coast?
 secondaryBanner:
-  buttonTitle: Know More
-  buttonUrl: cruises
-  featuredImage: ""
-  subtitle: SAVE on Ticketed Cruises
-  title: Adults at Kids prices
+  buttonTitle: The experience
+  buttonUrl: posts/gold-coast-australia-day-cruise-2027/
+  featuredImage: /uploads/17b4668a-b462-4c3f-b247-ed3ef1eaad5e.png
+  subtitle: Australia day charters
+  title: hit the water with our
 aboutSection:
   buttons:
     - buttonTitle: More about us
