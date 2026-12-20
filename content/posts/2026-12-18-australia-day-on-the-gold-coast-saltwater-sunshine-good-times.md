@@ -13,7 +13,7 @@ meta:
     favourite tunes."
   title: "Australia Day Gold Coast 2027: Celebrate on a Boat"
 ---
-## P﻿rivate Australia Day Boat Charters 
+## An iconic Aussie summer boat party
 
 A cold drink in hand, your favourite tunes playing, sunshine on your skin and your best mates by your side. What's more Aussie than that?
 
