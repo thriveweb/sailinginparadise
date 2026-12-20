@@ -1,6 +1,6 @@
 ---
 template: SinglePost
-title: "Australia Day 2027: An Iconic Aussie Summer Boat Party"
+title: Gold Coast Australia Day Cruise 2027
 status: Published
 date: 2026-12-08T14:00:00.000Z
 featuredImage: /uploads/17b4668a-b462-4c3f-b247-ed3ef1eaad5e.png
@@ -13,11 +13,11 @@ meta:
     favourite tunes."
   title: "Australia Day Gold Coast 2027: Celebrate on a Boat"
 ---
+## P﻿rivate Australia Day Boat Charters 
+
 A cold drink in hand, your favourite tunes playing, sunshine on your skin and your best mates by your side. What's more Aussie than that?
 
 If you're looking for things to do on Australia Day on the Gold Coast, there's no better way to make the most of the summer public holiday than spending it out on the water.
-
- ﻿
 
 ![](/uploads/photo-12-12-2026-9-48-52-am.jpg)
 
@@ -25,11 +25,7 @@ If you're looking for things to do on Australia Day on the Gold Coast, there's n
 
 ## There's nothing quite like Australia Day on the Broadwater.
 
- ﻿
-
 The Gold Coast Broadwater comes alive on Australia Day. Boats and jet skis fill the waterways, music is playing and everyone is out enjoying the summer sunshine. The atmosphere at the islands is even better. Think beach cricket, paddleboarding, refreshing swims, cold drinks and good tunes. There's an infectious energy that makes Australia Day one of our favourite days of the year to be out on the water. And what better way to beat the January heat than with a refreshing dip in the saltwater, a beautiful sea breeze and your own private boat to retreat to?
-
- ﻿
 
 ![](/uploads/photo-4-11-2025-3-24-44-pm.jpg)
 
@@ -43,15 +39,11 @@ Whether you're planning a day out with your closest mates, bringing the family t
 
 Got a bigger group? We can combine two or three of our vessels for an unforgettable raft-up experience, accommodating groups of 43 to 102 guests.
 
- ﻿
-
 ![](/uploads/photo-31-5-2026-4-46-13-pm-1-.jpg)
 
 ## ﻿
 
 ## Just bring your mates. We've got the rest covered.
-
- ﻿
 
 We make organising your Australia Day boat party easy, with everything you need for a great day on the water included in your private charter.
 
@@ -59,15 +51,11 @@ We provide eskies stocked with ice, an onboard sound system with Spotify Premium
 
 BYO food and drinks are welcome at no additional cost, or you can leave the catering and beverages to us for an even more effortless day.﻿
 
- ﻿
-
 ![](/uploads/287fb5bd-3d1c-498a-9ae6-885524e6f940.jpg)
 
 ## Good vibes. Great crew.
 
 Our fun and friendly crew are a big part of what makes a day with Sailing in Paradise so special. Your experienced skipper will choose the best sailing route and island stop based on the conditions of the day, while your onboard hostess will make sure all you need to do is sit back, relax and enjoy yourself. We'll even capture photos and videos throughout your charter and send them to you afterwards, free of charge. More time making memories, less time behind your phone.
-
- ﻿
 
 ![](/uploads/45612d4c-023c-4409-ab6a-6cbeecabc6a6.png)
 
@@ -78,8 +66,6 @@ Our Australia Day private boat charters depart from Marina Mirage, Main Beach, w
 Prices start from $1,800 for a three-hour private charter aboard Spirit of Gwonda. That's just $60 per person when shared between 30 mates!
 
 Want to make the most of the public holiday? Extend your charter to four or six hours for even more time to swim, sail and soak up the good vibes.
-
- ﻿
 
 ![](/uploads/photo-21-11-2025-11-09-32-am-1-.jpg)
 
