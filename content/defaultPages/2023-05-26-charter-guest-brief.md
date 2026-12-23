@@ -51,7 +51,7 @@ content: >-
   ![](/uploads/marina-map-2-.jpg)
 
 
-  ![](/uploads/marina-map.jpg)
+  ![]()
 
 
   ###### BOARDING INFO
